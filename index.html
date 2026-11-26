@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f7fb" />
+    <meta name="description" content="Find your next job near you, upload your CV once, and apply with confidence." />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self' https:; upgrade-insecure-requests" />
+    <title>Workway — Find your next move</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="redesign.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="demo-banner" role="note"><strong>Public demo only.</strong> Do not enter real personal information or upload real CVs. Applications submitted here are not sent to employers.</div>
+    <div class="app-shell">
+      <header class="site-header">
+        <div class="site-header-inner">
+          <a class="brand" href="#" aria-label="Workway home" data-view="jobs">
+            <span class="brand-mark">w</span><span>workway<span class="brand-period">.</span></span>
+          </a>
+          <nav class="main-nav" aria-label="Main navigation">
+            <button class="nav-link active" data-view="jobs">Find a job</button>
+            <button class="nav-link" data-view="seeker">My applications</button>
+            <button class="nav-link" data-view="employer">For employers</button>
+          </nav>
+          <div class="header-actions">
+            <button class="admin-link" data-view="admin">Admin</button>
+            <button class="profile-menu" data-view="seeker"><span class="avatar avatar-purple">JD</span><span class="profile-name">Jordan Davis</span><span class="profile-caret">⌄</span></button>
+          </div>
+        </div>
+      </header>
+      <main class="main-content"><div id="view-root" class="view-root"></div></main>
+    </div>
+
+    <div class="modal-backdrop" id="modal-backdrop" hidden>
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" id="modal-close" aria-label="Close dialog">×</button>
+        <div id="modal-content"></div>
+      </section>
+    </div>
+    <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  </body>
+</html>
